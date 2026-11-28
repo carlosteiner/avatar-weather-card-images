@@ -11,6 +11,7 @@
       "count": 195,
       "bytes": 25591302,
       "sha256": "5b7aa42db9a709d579fdddcf702df4a0d100c0acfa26ba7655a3c6bd1d9ef669",
+      "preview_url": "https://raw.githubusercontent.com/carlosteiner/avatar-weather-card-images/main/previews/amanda.webp?v=5b7aa42db9a7",
       "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/amanda-v1.0.0/amanda-1.0.0.zip"
     },
     {
@@ -24,6 +25,7 @@
       "count": 195,
       "bytes": 13941553,
       "sha256": "011098dd3347d4636d6bda9b454d323939cf8d2f301cbb2ead47316dd8cfe529",
+      "preview_url": "https://raw.githubusercontent.com/carlosteiner/avatar-weather-card-images/main/previews/laura.webp?v=011098dd3347",
       "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/laura-v1.0.0/laura-1.0.0.zip"
     },
     {
@@ -37,6 +39,7 @@
       "count": 195,
       "bytes": 8497603,
       "sha256": "05c93ffe2af841a35572dd090eb37ceb5bf552682a82c51dc958a378ce0a492d",
+      "preview_url": "https://raw.githubusercontent.com/carlosteiner/avatar-weather-card-images/main/previews/samanta.webp?v=05c93ffe2af8",
       "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/samanta-v1.0.1/samanta-1.0.1.zip"
     }
   ]

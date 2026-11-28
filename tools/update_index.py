@@ -6,7 +6,7 @@
 
 The release tag must be <id>-v<version>; both must match series.json inside the zip. Nothing is written when the zip is not valid.
 """
-import argparse, hashlib, json, re, sys, zipfile
+import argparse, hashlib, json, os, re, sys, zipfile
 
 TAG = re.compile(r"^([a-z0-9][a-z0-9_-]{0,39})-v(\d+\.\d+\.\d+)$")
 MAX_ZIP, MAX_FILES, MAX_UNPACKED = 150 * 1024 * 1024, 700, 400 * 1024 * 1024
@@ -45,6 +45,18 @@ def check_zip(path, sid, version):
     return data, meta, len(pics)
 
 
+def add_preview(zip_path, sid, repo, root, sha):
+    """previews/<id>.webp for the panel. Optional: a set without a preview is still a good set."""
+    try:
+        from make_preview import make_preview       # needs Pillow
+        make_preview(zip_path, os.path.join(root, "previews", f"{sid}.webp"))
+    except Exception as err:   # noqa: BLE001 - never keeps a set out of the catalog
+        print(f"WARNING: no preview made: {err}")
+        return ""
+    # the ?v= changes with the zip, so a new version is not hidden by a cached picture
+    return f"https://raw.githubusercontent.com/{repo}/main/previews/{sid}.webp?v={sha[:12]}"
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--tag", required=True)
@@ -67,14 +79,19 @@ def main():
         if not old:
             print("nothing to remove (that version is not the one in the catalog)")
             return
+        picture = os.path.join(os.path.dirname(a.index), "previews", f"{sid}.webp")
+        if os.path.isfile(picture):
+            os.remove(picture)
     else:
         if not a.zip or not a.repo:
             fail("--zip and --repo are needed")
         data, meta, count = check_zip(a.zip, sid, version)
         name = a.zip.replace("\\", "/").rsplit("/", 1)[-1]
+        sha = hashlib.sha256(data).hexdigest()
+        preview = add_preview(a.zip, sid, a.repo, os.path.dirname(a.index), sha)
         series.append({"id": sid, "name": meta["name"], "version": version, "description": meta.get("description", ""),
                        "author": meta["author"], "license": meta["license"], "attribution": meta.get("attribution", ""),
-                       "count": count, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+                       "count": count, "bytes": len(data), "sha256": sha, **({"preview_url": preview} if preview else {}),
                        "zip_url": f"https://github.com/{a.repo}/releases/download/{a.tag}/{name}"})
     series.sort(key=lambda e: e["id"])
     json.dump({"series": series}, open(a.index, "w"), indent=2, ensure_ascii=False)
