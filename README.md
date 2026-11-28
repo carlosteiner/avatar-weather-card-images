@@ -21,4 +21,4 @@ Anyone can propose a set: open an issue or a pull request with the zip (or a lin
 
 ## Licence
 
-The sets published here by Carlo (Amanda, Laura, Samanta) are licensed under [CC BY 4.0](LICENSE): free to use and share, with credit. The licence of every set is stated in its own `series.json`.
+The sets published here by Carlo (Amanda, Laura, Samanta, Samira, Emma) are licensed under [CC BY 4.0](LICENSE): free to use and share, with credit. The licence of every set is stated in its own `series.json`.
