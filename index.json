@@ -41,6 +41,20 @@
       "sha256": "05c93ffe2af841a35572dd090eb37ceb5bf552682a82c51dc958a378ce0a492d",
       "preview_url": "https://raw.githubusercontent.com/carlosteiner/avatar-weather-card-images/main/previews/samanta.webp?v=05c93ffe2af8",
       "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/samanta-v1.0.1/samanta-1.0.1.zip"
+    },
+    {
+      "id": "samira",
+      "name": "Samira",
+      "version": "1.0.0",
+      "description": "Curly-haired character with a scruffy mixed-breed dog, polished cartoon illustration on a pedestal disc",
+      "author": "Carlo",
+      "license": "CC BY 4.0",
+      "attribution": "Carlo, CC BY 4.0 (invented character)",
+      "count": 195,
+      "bytes": 10737373,
+      "sha256": "df968733846031070f21bebf3fbbe58d501dad7e8d0e61c81236eb2b67dff7b9",
+      "preview_url": "https://raw.githubusercontent.com/carlosteiner/avatar-weather-card-images/main/previews/samira.webp?v=df9687338460",
+      "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/samira-v1.0.0/samira-1.0.0.zip"
     }
   ]
 }
