@@ -15,6 +15,20 @@
       "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/amanda-v1.0.0/amanda-1.0.0.zip"
     },
     {
+      "id": "emma",
+      "name": "Emma",
+      "version": "1.0.0",
+      "description": "Auburn-haired character with a beagle, semi-realistic digital fashion illustration on a pedestal disc",
+      "author": "Carlo",
+      "license": "CC BY 4.0",
+      "attribution": "Carlo, CC BY 4.0 (invented character)",
+      "count": 195,
+      "bytes": 12014304,
+      "sha256": "def684526a738f10c29e0bad817951b6c7518d270e7f9989f1dfcb205fb19ed4",
+      "preview_url": "https://raw.githubusercontent.com/carlosteiner/avatar-weather-card-images/main/previews/emma.webp?v=def684526a73",
+      "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/emma-v1.0.0/emma-1.0.0.zip"
+    },
+    {
       "id": "laura",
       "name": "Laura",
       "version": "1.0.0",
