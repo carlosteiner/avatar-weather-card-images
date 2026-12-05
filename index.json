@@ -43,6 +43,20 @@
       "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/laura-v1.0.0/laura-1.0.0.zip"
     },
     {
+      "id": "luca",
+      "name": "Luca",
+      "version": "1.0.0",
+      "description": "Dark-haired man with a Vizsla dog, gouache and coloured pencil menswear illustration on a walnut plinth",
+      "author": "Carlo",
+      "license": "CC BY 4.0",
+      "attribution": "Carlo, CC BY 4.0 (invented character)",
+      "count": 195,
+      "bytes": 12670019,
+      "sha256": "fbeacd268021f5e42f3c5edd7b585bc7ab769a12d4f4fa8ad702ededc98ad786",
+      "preview_url": "https://raw.githubusercontent.com/carlosteiner/avatar-weather-card-images/main/previews/luca.webp?v=fbeacd268021",
+      "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/luca-v1.0.0/luca-1.0.0.zip"
+    },
+    {
       "id": "samanta",
       "name": "Samanta",
       "version": "1.0.1",
