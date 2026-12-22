@@ -83,6 +83,20 @@
       "sha256": "df968733846031070f21bebf3fbbe58d501dad7e8d0e61c81236eb2b67dff7b9",
       "preview_url": "https://raw.githubusercontent.com/carlosteiner/avatar-weather-card-images/main/previews/samira.webp?v=df9687338460",
       "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/samira-v1.0.0/samira-1.0.0.zip"
+    },
+    {
+      "id": "tina",
+      "name": "Tina",
+      "version": "1.0.0",
+      "description": "Tall slim woman with a black chin-length bob and a slim fawn whippet, modern gouache fashion illustration on a thin round disc",
+      "author": "Carlo",
+      "license": "CC BY 4.0",
+      "attribution": "Carlo, CC BY 4.0 (invented character)",
+      "count": 195,
+      "bytes": 8630627,
+      "sha256": "271231683c900ad1a2327acea37ee2bcb3a3874aefd187895e6545d10b915f87",
+      "preview_url": "https://raw.githubusercontent.com/carlosteiner/avatar-weather-card-images/main/previews/tina.webp?v=271231683c90",
+      "zip_url": "https://github.com/carlosteiner/avatar-weather-card-images/releases/download/tina-v1.0.0/tina-1.0.0.zip"
     }
   ]
 }
